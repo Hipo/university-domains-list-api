@@ -10,9 +10,19 @@ Provides a search endpoint you can search for an autocomplete for university nam
 
 Feel free to update the list from [university-domains-list](https://github.com/hipo/university-domains-list)
 
+Get the https version from [https://university-domains-list-api-g36q.onrender.com/](https://university-domains-list-api-g36q.onrender.com/)
 
 
-## SEARCH FROM OUR PUBLIC API
+## SEARCH FROM OUR DEPLOYED API
+-----------------
+
+    https://university-domains-list-api-g36q.onrender.com/
+    
+    https://university-domains-list-api-g36q.onrender.com/search?name=middle
+    
+    https://university-domains-list-api-g36q.onrender.com/search?name=middle&country=turkey
+
+## SEARCH FROM OUR LOCAL API
 -----------------
 
     http://universities.hipolabs.com
