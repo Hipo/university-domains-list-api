@@ -22,7 +22,7 @@ Get the https version from [https://university-domains-list-api-g36q.onrender.co
     
     https://university-domains-list-api-g36q.onrender.com/search?name=middle&country=turkey
 
-## SEARCH FROM OUR PUBLIC API
+## SEARCH FROM OUR LOCAL API
 -----------------
 
     http://universities.hipolabs.com
