@@ -198,7 +198,7 @@ def index():
     """API documentation and information"""
     base_url = request.url_root.rstrip('/')
     
-    data = {
+    response_data = {
         'name': 'University Domains and Names API',
         'version': '2.0',
         'author': {
@@ -227,7 +227,7 @@ def index():
         },
         'universities_count': len(data)
     }
-    return jsonify(data)
+    return jsonify(response_data)
 
 # Error handlers
 @app.errorhandler(404)
