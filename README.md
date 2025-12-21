@@ -13,6 +13,14 @@ Feel free to update the list from [university-domains-list](https://github.com/h
 Get the https version from [https://university-domains-list-api-g36q.onrender.com/](https://university-domains-list-api-g36q.onrender.com/)
 
 
+## SEARCH FROM OUR DEPLOYED API
+-----------------
+
+    https://university-domains-list-api-g36q.onrender.com/
+    
+    https://university-domains-list-api-g36q.onrender.com/search?name=middle
+    
+    https://university-domains-list-api-g36q.onrender.com/search?name=middle&country=turkey
 
 ## SEARCH FROM OUR PUBLIC API
 -----------------
