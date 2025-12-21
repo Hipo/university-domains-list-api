@@ -9,6 +9,7 @@ University Domains and Names API
 Provides a search endpoint you can search for an autocomplete for university name or/and filter by country.
 
 Feel free to update the list from [university-domains-list](https://github.com/hipo/university-domains-list)
+
 Get the https version from [https://university-domains-list-api-g36q.onrender.com/](https://university-domains-list-api-g36q.onrender.com/)
 
 
