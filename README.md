@@ -1,6 +1,18 @@
 University Domains and Names API
 =================================
 
+> [!IMPORTANT]
+> **The free hosted API at `universities.hipolabs.com` has been shut down.**
+>
+> We ran it at no cost for many years, but most of its traffic had become API abuse and
+> AI crawlers rather than real projects, and keeping it online was no longer reasonable.
+> The address no longer answers.
+>
+> The code in this repository still works: you can [run it yourself](#run-the-project) in
+> a few minutes. The data itself stays free and maintained in
+> [university-domains-list](https://github.com/Hipo/university-domains-list), where you
+> can also download the JSON file directly.
+
 
 
 ### An API and JSON list contains domains, names and countries of most of the universities of the world.
@@ -12,15 +24,12 @@ Feel free to update the list from [university-domains-list](https://github.com/h
 
 
 
-## SEARCH FROM OUR PUBLIC API
+## Public API (shut down)
 -----------------
 
-    http://universities.hipolabs.com
-    
-    http://universities.hipolabs.com/search?name=middle
-    
-    http://universities.hipolabs.com/search?name=middle&country=turkey
-    
+The public instance at `universities.hipolabs.com` is no longer available. The examples
+below work the same way against your own instance, for example `http://localhost:5000`.
+
 
 ## API Search Endpoint
 
@@ -131,6 +140,12 @@ If the university dataset changes, the API won't automatically update it. Use th
 - Install requirements
 `pip install -r requirements.txt`
 - Run server `python app.py`
+- Query it at `http://localhost:5000/search?name=middle`
+
+The server downloads the latest `world_universities_and_domains.json` from
+[university-domains-list](https://github.com/Hipo/university-domains-list) the first time it
+is queried. If you put it on the public internet, consider rate limiting it: that is the
+traffic that made the free instance impossible to keep running.
 
 
 
