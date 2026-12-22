@@ -111,27 +111,38 @@ To paginate requests, we can use the limit and offset parameters. This allows to
     }
     ]
 
-## API Update Endpoint
-If the university dataset changes, the API won't automatically update it. Use this endpoint to force a refresh.
+## Searching
+| Parameter | Matches |
+| --- | --- |
+| `name` | Start of the university's name, or of any word in it |
+| `name_contains` | Text anywhere in the name that starts at the beginning of a word |
+| `country` | Exact country name, ignoring case |
+| `domain` | Exact domain |
+| `limit`, `offset` | Pagination |
 
-### Request
-    /update
+`name` and `name_contains` can each be combined with `country`. Results for `name` are in alphabetical order of the matching text.
 
-### Response
-    {
-        'status': str,
-        'message': str
-    }
+## Dataset updates
+The hosted API is republished automatically when the [list](https://github.com/hipo/university-domains-list) changes. The old `/update` endpoint still answers, but does nothing.
 
 ## Run the Project
+The API is a [Cloudflare Worker](https://developers.cloudflare.com/workers/) with the list bundled into it. You need Node.js 22 or newer.
 
-- Clone Project 
+- Clone the project
 `git clone https://github.com/Hipo/university-domains-list-api.git`
-- Setup and activate your virtual environment
-- Install requirements
-`pip install -r requirements.txt`
-- Run server `python app.py`
+- Install the dependencies
+`npm install`
+- Download the latest list
+`npm run data`
+- Run the tests
+`npm test`
+- Start a local server
+`npm run dev`
 
+To host your own copy, run `npm run deploy` with your own Cloudflare account.
+
+### Python version
+`app.py` is the original Flask server. To run it instead, install the requirements with `pip install -r requirements.txt`, then run `python app.py`. It only picks up list changes when `/update` is called.
 
 
 ## Contribution
